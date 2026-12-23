@@ -1,0 +1,16 @@
+PROJECT NEXUS - KOZHIKODE FACILITY VALIDATION
+=======================================================
+Total facilities: 508
+CRS: EPSG:4326
+Geometry types: {'Point': 314, 'Polygon': 193, 'LineString': 1}
+Null geometries: 0
+Empty geometries: 0
+Invalid geometries: 0
+Outside city boundary: 0
+Missing/placeholder names: 30
+Missing categories: 0
+Duplicate OSM IDs: None
+Category counts: {'education': 303, 'healthcare': 163, 'emergency': 29, 'transport': 13}
+Bounds: [75.7382345, 11.1662567, 75.8604163, 11.3463891]
+Coordinate ranges valid: True
+Note: OSM is community-maintained; these checks assess data consistency, not completeness.

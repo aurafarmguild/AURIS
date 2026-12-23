@@ -1,0 +1,110 @@
+{
+  "project": "PROJECT NEXUS",
+  "city": "Kozhikode",
+  "source": "OpenStreetMap",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "Open Database License (ODbL)",
+  "created_at_utc": "2026-11-26T11:02:13.511189+00:00",
+  "crs": "EPSG:4326",
+  "schema_version": "1.0",
+  "common_fields": [
+    "nexus_id",
+    "nexus_layer",
+    "nexus_category",
+    "nexus_name",
+    "nexus_city",
+    "nexus_source"
+  ],
+  "layers": {
+    "boundary": {
+      "features": 1,
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "null_geometries": 0,
+      "empty_geometries": 0,
+      "invalid_geometries": 0,
+      "crs": "EPSG:4326",
+      "file": "kozhikode_boundary.geojson"
+    },
+    "road_nodes": {
+      "features": 8658,
+      "geometry_types": {
+        "Point": 8658
+      },
+      "null_geometries": 0,
+      "empty_geometries": 0,
+      "invalid_geometries": 0,
+      "crs": "EPSG:4326",
+      "file": "kozhikode_road_nodes.geojson"
+    },
+    "road_edges": {
+      "features": 21515,
+      "geometry_types": {
+        "LineString": 21515
+      },
+      "null_geometries": 0,
+      "empty_geometries": 0,
+      "invalid_geometries": 0,
+      "crs": "EPSG:4326",
+      "file": "kozhikode_road_edges.geojson"
+    },
+    "facilities": {
+      "features": 508,
+      "geometry_types": {
+        "Point": 314,
+        "Polygon": 193,
+        "LineString": 1
+      },
+      "null_geometries": 0,
+      "empty_geometries": 0,
+      "invalid_geometries": 0,
+      "crs": "EPSG:4326",
+      "file": "kozhikode_facilities.geojson"
+    }
+  },
+  "boundary_coverage": {
+    "boundary": {
+      "features_not_intersecting_boundary": 0
+    },
+    "road_nodes": {
+      "features_not_intersecting_boundary": 85
+    },
+    "road_edges": {
+      "features_not_intersecting_boundary": 23
+    },
+    "facilities": {
+      "features_not_intersecting_boundary": 0
+    }
+  },
+  "facility_category_counts": {
+    "education": 303,
+    "healthcare": 163,
+    "emergency": 29,
+    "transport": 13
+  },
+  "road_edge_class_counts": {
+    "['residential']": 14664,
+    "['unclassified']": 2562,
+    "['secondary']": 1405,
+    "['primary']": 1132,
+    "['tertiary']": 1077,
+    "['living_street']": 284,
+    "['trunk']": 190,
+    "['unclassified' 'residential']": 84,
+    "['primary_link']": 53,
+    "['tertiary_link']": 18,
+    "['living_street' 'residential']": 10,
+    "['secondary_link']": 10,
+    "['trunk_link']": 10,
+    "['tertiary' 'residential']": 8,
+    "['road']": 6,
+    "['residential' 'road']": 2
+  },
+  "notes": [
+    "Road edges retain their directed-network representation.",
+    "Directed edge counts and lengths are not unique physical-road counts or lengths.",
+    "OpenStreetMap is community-maintained and may be incomplete.",
+    "Common NEXUS fields are added while source attributes are preserved."
+  ]
+}
